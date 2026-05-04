@@ -1,0 +1,10 @@
+Test PR for Vaiz GitHub integration
+
+Changes:
+- Added login flow notes
+- Created test content for integration checks
+
+Purpose:
+- Verify PR linking in Vaiz
+- Check PR status (open / merged / closed)
+- Validate activity sync and comments
